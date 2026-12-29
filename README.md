@@ -7,7 +7,7 @@
 
 ---
 
-## Key Features (Round 3)
+## Key Features
 
 - **Sub-5-Second AI Brief Analysis (`backend/app/services/nvidia_service.py`):** Single-shot parallel non-thinking inference on NVIDIA NIM (`nvidia/nemotron-3.5-lightning-30b-a3b`), `<5ms` LRU repeat cache, non-blocking background history persistence, and an automatic `<1ms` verbatim-quoted fallback so analysis never stalls.
 - **Mandatory Commercial & Delivery Audits:** Every project automatically checks **Budget & Pricing** and **Submission Date & Launch Timeline** (`Confirmed`, `Unclear`, or `Missing`) and generates blocking client questions whenever either is missing or vague.
