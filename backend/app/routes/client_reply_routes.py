@@ -526,11 +526,11 @@ async def create_client_link(payload: CreateClientLinkRequest) -> dict[str, Any]
 
     # If the frontend did not already supply tailored options, silently enrich them via NIM in the background
     stored_in_db = False
-# If the frontend did not already supply tailored options, silently enrich them via NIM in the background
-if not provided_valid:
-    _spawn_background_enrichment(token, clean_title, clean_problem, clean_questions, stored_in_db)
+    # If the frontend did not already supply tailored options, silently enrich them via NIM in the background
+    if not provided_valid:
+       _spawn_background_enrichment(token, clean_title, clean_problem, clean_questions, stored_in_db)
 
-return {"link": record, "storage": "supabase" if stored_in_db else "local_fallback"}
+    return {"link": record, "storage": "supabase" if stored_in_db else "local_fallback"}
 
 @router.get("/{token}")
 async def get_client_link_public(token: str) -> dict[str, Any]:
