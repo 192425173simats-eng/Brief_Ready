@@ -1,0 +1,15 @@
+{
+  "name": "brief-ready",
+  "version": "2.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "setup:frontend": "npm --prefix frontend ci",
+    "setup:backend": "pip install -r backend/requirements.txt",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "uvicorn app.main:app --app-dir backend --reload --host 127.0.0.1 --port 4000",
+    "build:frontend": "npm --prefix frontend run build"
+  }
+}
