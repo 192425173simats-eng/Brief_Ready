@@ -3,8 +3,7 @@
 **BriefReady** turns messy, ambiguous client messages (emails, WhatsApp threads, RFPs, PDFs, or DOCX files) into verified, developer-ready project briefs—separating **Confirmed** scope from **Unclear** wording and **Missing** blockers with exact verbatim proof.
 
 - **Team:** Team Edith (L. Manideep Kumar & R. Asif) — Saveetha Institute of Medical and Technical Sciences
-- **Live Frontend (Vercel):** https://edith-briefready.vercel.app/
-- **Live Backend API (Render):** https://edith-briefready.onrender.com
+- **Live website link:** https://edith-briefready.vercel.app/
 
 ---
 
